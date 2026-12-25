@@ -65,7 +65,7 @@ const pages = [
 <p class="page-kicker">THE STYLE FILES</p>
 <h2>Girls.</h2>
 
-<img src="${photos.j5}" class="photo photo-fit-j5">
+<img src="images/j5.jpeg" class="photo photo-fit-j5" alt="Our OOTD together">
 
 <p class="quote">We didn't come to play.</p>
 
